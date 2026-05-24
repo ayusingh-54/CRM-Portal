@@ -1,0 +1,13 @@
+version: "3.9"
+services:
+  mongo:
+    image: mongo:7
+    container_name: forgeflow-mongo
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - forgeflow_mongo_data:/data/db
+
+volumes:
+  forgeflow_mongo_data:
